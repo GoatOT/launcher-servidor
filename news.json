@@ -1,6 +1,20 @@
 {
   "noticias": [
     {
+      "tipo": "Atualização",
+      "data": "01/12/2026",
+      "titulo": "Sua casa, piso por piso",
+      "texto": "A aba Casas da Cyclopedia ganhou vida: escolha a cidade e veja a casa pintada em dourado no mapa, andar por andar. Dê seu lance, mude-se ou transfira sem sair do jogo.",
+      "link": ""
+    },
+    {
+      "tipo": "Atualização",
+      "data": "01/12/2026",
+      "titulo": "Client turbinado",
+      "texto": "Lista de magias na lateral com foto e busca, arcos de vida e mana ajustáveis no HUD, Store com busca e VIP no topo e Highscores em português. Abra o launcher e jogue.",
+      "link": ""
+    },
+    {
       "tipo": "Evento",
       "data": "01/12/2026",
       "titulo": "Abertura oficial: sexta-feira, 11/12",
