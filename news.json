@@ -1,6 +1,34 @@
 {
   "noticias": [
     {
+      "tipo": "Evento",
+      "data": "01/12/2026",
+      "titulo": "Abertura oficial: sexta-feira, 11/12",
+      "texto": "Os portões se abrem dia 11/12. Crie sua conta em goatot.com.br e garanta seu nome. Mundo único: todo mundo começa junto.",
+      "link": "https://goatot.com.br"
+    },
+    {
+      "tipo": "Novidade",
+      "data": "01/12/2026",
+      "titulo": "Fenda da Horda",
+      "texto": "Caçando, às vezes uma fenda elétrica se abre no chão. Pise nela e enfrente uma horda daquele monstro, muitos deles com dust da Forge.",
+      "link": ""
+    },
+    {
+      "tipo": "Atualização",
+      "data": "01/12/2026",
+      "titulo": "Store nova e minimapa completo",
+      "texto": "A Store ganhou visual novo e textos em português. E o minimapa agora já vem com o mundo inteiro desenhado.",
+      "link": ""
+    },
+    {
+      "tipo": "Promoção",
+      "data": "01/12/2026",
+      "titulo": "VIP de 1 ano = Loyalty máximo",
+      "texto": "Com 1 ano de VIP você chega direto ao bônus máximo de Loyalty: +10 nas suas skills principais e o título Enlightened of GoatOT.",
+      "link": ""
+    },
+    {
       "tipo": "Atualização",
       "data": "24/11/2026",
       "titulo": "Launcher oficial no ar",
