@@ -2,6 +2,13 @@
   "noticias": [
     {
       "tipo": "Atualização",
+      "data": "02/12/2026",
+      "titulo": "Monk afiado e trade mais rápido",
+      "texto": "O HUD do Monk ficou nítido, com Harmony e Serene à vista. No trade com NPC, fixe seus itens no topo (o Loot Pouch já vem fixado), ordene por nome ou preço e veja quanto de cap sobra antes de comprar.",
+      "link": ""
+    },
+    {
+      "tipo": "Atualização",
       "data": "01/12/2026",
       "titulo": "Sua casa, piso por piso",
       "texto": "A aba Casas da Cyclopedia ganhou vida: escolha a cidade e veja a casa pintada em dourado no mapa, andar por andar. Dê seu lance, mude-se ou transfira sem sair do jogo.",
