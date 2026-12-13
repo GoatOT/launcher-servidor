@@ -2,6 +2,13 @@
   "noticias": [
     {
       "tipo": "Evento",
+      "data": "13/12/2026",
+      "titulo": "Corrida ao Level 1000: R$ 1.000 no PIX",
+      "texto": "Os 3 primeiros a chegar ao level 1000 ganham dinheiro de verdade: R$ 500 para o 1º, R$ 300 para o 2º e R$ 200 para o 3º. A largada é no lançamento, quarta 16/12 às 19h. Todo mundo começa do zero, junto. Vai ficar de fora?",
+      "link": "https://goatot.com.br/?news/archive/7"
+    },
+    {
+      "tipo": "Evento",
       "data": "08/12/2026",
       "titulo": "Beta recompensado: ganhe até 250 Tibia Coins",
       "texto": "Estamos em beta até a manhã de 16/12. Chegue ao level 100 e ganhe 50 TC; cada bug confirmado vale +25 TC (até 250 TC por conta). Reporte no site ou no Discord. Os coins entram na sua conta no lançamento.",
