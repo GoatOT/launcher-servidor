@@ -2,6 +2,13 @@
   "noticias": [
     {
       "tipo": "Evento",
+      "data": "17/12/2026",
+      "titulo": "Evento: Exercise 1.5x mais rápido até 18/12",
+      "texto": "Todas as exercise weapons batem 1.5x mais rápido no dummy: normal, durable e lasting, para todas as vocações. Sua skill e seu magic level sobem 1.5x mais rápido. Vale até sexta, 18/12, às 23h59. Bora treinar!",
+      "link": "https://goatot.com.br/?news/archive/8"
+    },
+    {
+      "tipo": "Evento",
       "data": "14/12/2026",
       "titulo": "Nova data: abertura sexta-feira, 15/01, às 19h",
       "texto": "A abertura mudou para sexta-feira, 15/01, às 19h (horário de Brasília). Mais tempo para entregar tudo 100%. Crie sua conta em goatot.com.br e garanta seu nome. Mundo único: todo mundo começa junto.",
